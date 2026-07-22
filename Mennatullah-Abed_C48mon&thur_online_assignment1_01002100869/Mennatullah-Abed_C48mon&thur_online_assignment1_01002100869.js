@@ -198,8 +198,8 @@ console.log(myTxtArr);
 //Q1
 /*
 forEach() is an array method.
-It iterates over array elements, executing a specified function once for each element in the array and the function
-can't contain "break" or "continue" statements.
+It iterates over array elements, executing a specified function once for each element in the array and 
+this function can't contain "break" or "continue" statements.
 forEach() always returns undefined.
 
 for...of is a language statement used to construct a loop.
